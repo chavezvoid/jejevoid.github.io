@@ -153,9 +153,9 @@
                 <p>Disfruta de tus canciones amor mio jeje 🎶</p>
             </div>
         </div>
-        <audio id="melting-audio" src="The-Smiths-Pretty-Girls-Make-Graves.mp3"></audio>
-        <audio id="sycamore-tree-audio" src="Black-Sheep-Brie-Larson-Vocal-Version.mp3"></audio>
-        <audio id="call-me-audio" src="Miserable-Termonuclear.mp3"></audio>
+        <audio id="sycamore-tree-audio" src="The-Smiths-Pretty-Girls-Make-Graves.mp3"></audio>
+        <audio id="call-me-audio" src="Black-Sheep-Brie-Larson-Vocal-Version.mp3"></audio>
+        <audio id="melting-audio" src="Miserable-Termonuclear.mp3"></audio>
         <audio id="lottery-audio" src="The Cure - Just Like Heaven.mp3"></audio>
         <audio id="know-what-i-want-audio" src="Sabanas Blancas.mp3"></audio>
         <audio id="ridin-round-audio" src="Jósean Log - Beso.mp3"></audio>
@@ -185,18 +185,12 @@
             }
 
             // Reproducir fragmento de Melting
-            let meltingTimeout;
             function toggleMelting() {
                 toggleInfo('track3');
-                const audio = document.getElementById('Pretty-girls-audio');
+                const audio = document.getElementById('melting-audio');
                 if (audio.paused) {
                     audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(meltingTimeout);
-                    meltingTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 224000); // 15 segundos
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -204,18 +198,12 @@
             }
 
             // Reproducir fragmento de Sycamore Tree
-            let sycamoreTimeout;
             function toggleSycamoreTree() {
                 toggleInfo('track1');
                 const audio = document.getElementById('sycamore-tree-audio');
                 if (audio.paused) {
-                    audio.currentTime = 37;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(sycamoreTimeout);
-                    sycamoreTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -223,18 +211,12 @@
             }
 
             // Reproducir fragmento de Call Me
-            let callMeTimeout;
             function toggleCallMe() {
                 toggleInfo('track2');
                 const audio = document.getElementById('call-me-audio');
                 if (audio.paused) {
-                    audio.currentTime = 19;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(callMeTimeout);
-                    callMeTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -242,18 +224,12 @@
             }
 
             // Reproducir fragmento de Lottery
-            let lotteryTimeout;
             function toggleLottery() {
                 toggleInfo('track4');
                 const audio = document.getElementById('lottery-audio');
                 if (audio.paused) {
-                    audio.currentTime = 60;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(lotteryTimeout);
-                    lotteryTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -261,18 +237,12 @@
             }
 
             // Reproducir fragmento de Know What I Want
-            let knowWhatIWantTimeout;
             function toggleKnowWhatIWant() {
                 toggleInfo('track5');
                 const audio = document.getElementById('know-what-i-want-audio');
                 if (audio.paused) {
-                    audio.currentTime = 119;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(knowWhatIWantTimeout);
-                    knowWhatIWantTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -280,18 +250,12 @@
             }
 
             // Reproducir fragmento de Ridin' Round
-            let ridinRoundTimeout;
             function toggleRidinRound() {
                 toggleInfo('track6');
                 const audio = document.getElementById('ridin-round-audio');
                 if (audio.paused) {
-                    audio.currentTime = 45;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(ridinRoundTimeout);
-                    ridinRoundTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -299,18 +263,12 @@
             }
 
             // Reproducir fragmento de Rush
-            let rushTimeout;
             function toggleRush() {
                 toggleInfo('track7');
                 const audio = document.getElementById('rush-audio');
                 if (audio.paused) {
-                    audio.currentTime = 50;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(rushTimeout);
-                    rushTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -318,18 +276,12 @@
             }
 
             // Reproducir fragmento de Speed
-            let speedTimeout;
             function toggleSpeed() {
                 toggleInfo('track8');
                 const audio = document.getElementById('speed-audio');
                 if (audio.paused) {
-                    audio.currentTime = 51;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(speedTimeout);
-                    speedTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
@@ -337,18 +289,12 @@
             }
 
             // Reproducir fragmento de Loner
-            let lonerTimeout;
             function toggleLoner() {
                 toggleInfo('track9');
                 const audio = document.getElementById('loner-audio');
                 if (audio.paused) {
-                    audio.currentTime = 179;
+                    audio.currentTime = 0;
                     audio.play();
-                    clearTimeout(lonerTimeout);
-                    lonerTimeout = setTimeout(() => {
-                        audio.pause();
-                        audio.currentTime = 0;
-                    }, 15000);
                 } else {
                     audio.pause();
                     audio.currentTime = 0;
