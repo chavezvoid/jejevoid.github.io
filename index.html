@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Belen's favs songs :3</title>
+        <link rel="icon" type="png" href="descarga-removebg-preview.png">
+        <!-- Google Fonts: Dreamy Retro -->
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;600&family=Fira+Mono:wght@400;500&display=swap" rel="stylesheet">
+        <style>
+            body {
+                --main-gradient: linear-gradient(135deg, #ffecd2, #fcb69f, #ff9a9e, #fecfef, #c7ceea);
+                background: var(--main-gradient);
+                font-family: 'Quicksand', 'Segoe UI Emoji', sans-serif;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+                animation: fadeIn 1s ease-in;
+                transition: background 1s linear, background-image 3s cubic-bezier(0.4,0,0.2,1);
+            }
+
+            @keyframes gradientBG {
+                0% { background-position: 0% 50%; }
+                25% { background-position: 50% 100%; }
+                50% { background-position: 100% 50%; }
+                75% { background-position: 50% 0%; }
+                100% { background-position: 0% 50%; }
+            }
+            @keyframes fadeIn {
+                from { opacity: 0; }
+                to { opacity: 1; }
+            }
+            .container {
+                max-width: 800px;
+                margin: 0 auto;
+                background: rgba(255, 255, 255, 0.9);
+                border-radius: 20px;
+                padding: 30px;
+                box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            }
+            h1 {
+                text-align: center;
+                color: #a2453c;
+                font-size: 3em;
+                margin-bottom: 10px;
+                text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+                font-family: 'Pacifico', cursive;
+            }
+            .artist {
+                text-align: center;
+                font-size: 1.5em;
+                color: #746a6a;
+                margin-bottom: 30px;
+            }
+            .album-cover {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                margin: 0 auto 30px;
+                width: 220px;
+                height: 220px;
+                background: linear-gradient(45deg, #ff9a9e, #fecfef);
+                border-radius: 15px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+                text-align: center;
+            }
+            .album-cover img {
+                max-width: 200px;
+                max-height: 200px;
+                border-radius: 12px;
+                object-fit: cover;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.10);
+                display: block;
+            }
+            .tracklist {
+                list-style: none;
+                padding: 0;
+            }
+            .track {
+                background: linear-gradient(to right, #c7ceea, #ffecd2);
+                margin: 10px 0;
+                padding: 15px;
+                border-radius: 10px;
+                cursor: pointer;
+                transition: transform 0.3s, box-shadow 0.3s;
+                font-size: 1.2em;
+                color: #333;
+            }
+            .track:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            }
+            .track-info {
+                display: none;
+                margin-top: 10px;
+                padding: 15px;
+                background: rgba(255, 255, 255, 0.8);
+                border-radius: 10px;
+                border-left: 5px solid #ff9a9e;
+                animation: slideDown 0.5s ease-out;
+            }
+            @keyframes slideDown {
+                from { opacity: 0; transform: translateY(-20px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+            .footer {
+                text-align: center;
+                margin-top: 40px;
+                font-size: 1em;
+                color: #746a6a;
+                font-family: 'Fira Mono', monospace;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Belen's favs songs :3</h1>
+            <div class="artist">I love u my guineya :D</div>
+            <div class="album-cover"><img src="belensyyo.jpg" alt="Belen's favs songs :3"></div>
+            <ul class="tracklist">
+                <li class="track" onclick="toggleSycamoreTree()">1. The Smiths - Pretty Girls Make Graves</li>
+                <div id="track1" class="track-info">
+                    <p><strong>Descripción:</strong> Una pista introspectiva con melodías suaves y letras reflexivas sobre crecimiento personal.</p>
+                    <p><strong>Fragmento:</strong> "Toda la cancion amoi Jeje"</p>
+                </div>
+                <li class="track" onclick="toggleCallMe()">2. Black Sheep - Brie Larson</li>
+                <div id="track2" class="track-info">
+                    <p><strong>Descripción:</strong> Tema romántico con ritmos R&B y una voz seductora que invita a la conexión.</p>
+                    <p><strong>Fragmento:</strong> "Toda la cancion amoi Jeje"</p>
+                </div>
+                <li class="track" onclick="toggleMelting()">3. Perfecto Miserable - Termonuclear</li>
+                <div id="track3" class="track-info">
+                    <p><strong>Descripción:</strong> Una balada emotiva que explora sentimientos de vulnerabilidad y fusión emocional.</p>
+                    <p><strong>Fragmento:</strong> "Toda la cancion amoi Jeje"</p>
+                </div>
+                <li class="track" onclick="toggleLottery()">4. The Cure - Just Like Heaves</li>
+                <div id="track4" class="track-info">
+                    <p><strong>Descripción:</strong> Canción optimista sobre suerte y oportunidades, con beats upbeat y energía positiva.</p>
+                    <p><strong>Fragmento:</strong> "Toda la cancion amoi Jeje"</p>
+                </div>
+                <li class="track" onclick="toggleKnowWhatIWant()">5. Sabana blanca</li>
+                <div id="track5" class="track-info">
+                    <p><strong>Descripción:</strong> Himno de empoderamiento con confianza y determinación en las letras.</p>
+                    <p><strong>Fragmento:</strong> "Toda la cancion amoi Jeje"</p>
+                </div>
+                <li class="track" onclick="toggleRidinRound()">6. Josean Log - Beso</li>
+                <div id="track6" class="track-info">
+                    <p><strong>Descripción:</strong> Pista relajada con vibes de road trip y exploración urbana.</p>
+                    <p><strong>Fragmento:</strong> "Toda la cancion amoi Jeje"</p>
+                </div>
+                
+            </ul>
+            <div class="footer">
+                <p>Disfruta de tus canciones amor mio jeje 🎶</p>
+            </div>
+        </div>
+        <audio id="melting-audio" src="The-Smiths-Pretty-Girls-Make-Graves.mp3"></audio>
+        <audio id="sycamore-tree-audio" src="Black-Sheep-Brie-Larson-Vocal-Version.mp3"></audio>
+        <audio id="call-me-audio" src="Miserable-Termonuclear.mp3"></audio>
+        <audio id="lottery-audio" src="The Cure - Just Like Heaven.mp3"></audio>
+        <audio id="know-what-i-want-audio" src="Sabanas Blancas.mp3"></audio>
+        <audio id="ridin-round-audio" src="Jósean Log - Beso.mp3"></audio>
+       
+        <script>
+            // Gradientes para animar
+            const gradients = [
+                'linear-gradient(135deg, #ffecd2, #fcb69f, #ff9a9e, #fecfef, #c7ceea)',
+                'linear-gradient(135deg, #fcb69f, #ffecd2, #fecfef, #ff9a9e, #c7ceea)',
+                'linear-gradient(135deg, #fecfef, #c7ceea, #ffecd2, #fcb69f, #ff9a9e)',
+                'linear-gradient(135deg, #c7ceea, #ff9a9e, #fcb69f, #fecfef, #ffecd2)'
+            ];
+            let gradIndex = 0;
+            setInterval(() => {
+                gradIndex = (gradIndex + 1) % gradients.length;
+                document.body.style.setProperty('--main-gradient', gradients[gradIndex]);
+                document.body.style.background = 'var(--main-gradient)';
+            }, 7000);
+
+            function toggleInfo(trackId) {
+                const info = document.getElementById(trackId);
+                const allInfos = document.querySelectorAll('.track-info');
+                allInfos.forEach(i => {
+                    if (i !== info) i.style.display = 'none';
+                });
+                info.style.display = info.style.display === 'block' ? 'none' : 'block';
+            }
+
+            // Reproducir fragmento de Melting
+            let meltingTimeout;
+            function toggleMelting() {
+                toggleInfo('track3');
+                const audio = document.getElementById('Pretty-girls-audio');
+                if (audio.paused) {
+                    audio.currentTime = 0;
+                    audio.play();
+                    clearTimeout(meltingTimeout);
+                    meltingTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 224000); // 15 segundos
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Sycamore Tree
+            let sycamoreTimeout;
+            function toggleSycamoreTree() {
+                toggleInfo('track1');
+                const audio = document.getElementById('sycamore-tree-audio');
+                if (audio.paused) {
+                    audio.currentTime = 37;
+                    audio.play();
+                    clearTimeout(sycamoreTimeout);
+                    sycamoreTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Call Me
+            let callMeTimeout;
+            function toggleCallMe() {
+                toggleInfo('track2');
+                const audio = document.getElementById('call-me-audio');
+                if (audio.paused) {
+                    audio.currentTime = 19;
+                    audio.play();
+                    clearTimeout(callMeTimeout);
+                    callMeTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Lottery
+            let lotteryTimeout;
+            function toggleLottery() {
+                toggleInfo('track4');
+                const audio = document.getElementById('lottery-audio');
+                if (audio.paused) {
+                    audio.currentTime = 60;
+                    audio.play();
+                    clearTimeout(lotteryTimeout);
+                    lotteryTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Know What I Want
+            let knowWhatIWantTimeout;
+            function toggleKnowWhatIWant() {
+                toggleInfo('track5');
+                const audio = document.getElementById('know-what-i-want-audio');
+                if (audio.paused) {
+                    audio.currentTime = 119;
+                    audio.play();
+                    clearTimeout(knowWhatIWantTimeout);
+                    knowWhatIWantTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Ridin' Round
+            let ridinRoundTimeout;
+            function toggleRidinRound() {
+                toggleInfo('track6');
+                const audio = document.getElementById('ridin-round-audio');
+                if (audio.paused) {
+                    audio.currentTime = 45;
+                    audio.play();
+                    clearTimeout(ridinRoundTimeout);
+                    ridinRoundTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Rush
+            let rushTimeout;
+            function toggleRush() {
+                toggleInfo('track7');
+                const audio = document.getElementById('rush-audio');
+                if (audio.paused) {
+                    audio.currentTime = 50;
+                    audio.play();
+                    clearTimeout(rushTimeout);
+                    rushTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Speed
+            let speedTimeout;
+            function toggleSpeed() {
+                toggleInfo('track8');
+                const audio = document.getElementById('speed-audio');
+                if (audio.paused) {
+                    audio.currentTime = 51;
+                    audio.play();
+                    clearTimeout(speedTimeout);
+                    speedTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+
+            // Reproducir fragmento de Loner
+            let lonerTimeout;
+            function toggleLoner() {
+                toggleInfo('track9');
+                const audio = document.getElementById('loner-audio');
+                if (audio.paused) {
+                    audio.currentTime = 179;
+                    audio.play();
+                    clearTimeout(lonerTimeout);
+                    lonerTimeout = setTimeout(() => {
+                        audio.pause();
+                        audio.currentTime = 0;
+                    }, 15000);
+                } else {
+                    audio.pause();
+                    audio.currentTime = 0;
+                }
+            }
+        </script>
+    </body>
+</html>
